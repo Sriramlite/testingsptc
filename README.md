@@ -1,0 +1,2 @@
+# testingsptc
+Test sptc projects
